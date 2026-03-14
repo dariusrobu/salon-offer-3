@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Despre Noi | Lumière Beauty Studio</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><a href="index.html" style="text-decoration:none; color:inherit;">Lumière</a></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Acasă</a></li>
+                <li><a href="magazin.html">Colecție</a></li>
+                <li><a href="despre-noi.html">Despre Noi</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="cart-trigger" onclick="toggleCart(true)">
+            Coș (<span class="cart-count">0</span>)
+        </div>
+    </header>
+
+    <main>
+        <div class="container" style="max-width: 800px; margin: 8rem auto; padding: 0 4%;">
+            <span class="product-category" style="display: block; text-align: center; margin-bottom: 1rem;">Povestea Noastră</span>
+            <h1 style="font-family: var(--font-serif); font-size: 3.5rem; text-align: center; margin-bottom: 4rem; font-weight: 400;">Tradiție și Inovație</h1>
+            
+            <div style="font-size: 1.1rem; line-height: 2; color: #444;">
+                <p style="margin-bottom: 2rem;">Fondat în inima orașului, Lumière Beauty Studio a pornit de la o viziune simplă: fiecare persoană merită o experiență de îngrijire a părului care să combine luxul cu rezultatele reale, profesionale.</p>
+                
+                <p style="margin-bottom: 2rem;">Pasiunea noastră pentru estetica minimalistă și calitatea fără compromis ne-a condus la crearea propriei linii de produse. Fiecare formulă este testată în salonul nostru și rafinată până când atinge standardele noastre riguroase de performanță.</p>
+                
+                <div style="margin: 4rem 0; border-top: 1px solid #eee; border-bottom: 1px solid #eee; padding: 4rem 0; text-align: center; font-style: italic; font-family: var(--font-serif); font-size: 1.5rem;">
+                    "Frumusețea nu este doar un aspect, ci o stare de spirit pe care o cultivăm prin detalii."
+                </div>
+                
+                <p>Astăzi, Lumière este mai mult decât un studio; este o comunitate de oameni care apreciază simplitatea, transparența și arta îngrijirii de sine.</p>
+            </div>
+            
+            <div style="margin-top: 6rem; text-align: center;">
+                <a href="magazin.html" class="btn">Vezi Colecția</a>
+            </div>
+        </div>
+    </main>
+
+    <div class="overlay" id="overlay" onclick="toggleCart(false)"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2 style="font-family: var(--font-serif); font-size: 1.2rem;">Coșul Tău</h2>
+            <span style="cursor: pointer; font-size: 1.5rem;" onclick="toggleCart(false)">&times;</span>
+        </div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-footer">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 2rem; font-weight: 500;">
+                <span>TOTAL</span>
+                <span id="cart-total">0.00 RON</span>
+            </div>
+            <button class="btn" style="width: 100%;" id="checkout-trigger">Finalizează Comanda</button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

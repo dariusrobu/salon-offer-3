@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizare Comandă | Lumière Beauty Studio</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><a href="index.html" style="text-decoration:none; color:inherit;">Lumière</a></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Acasă</a></li>
+                <li><a href="magazin.html">Colecție</a></li>
+                <li><a href="despre-noi.html">Despre Noi</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="cart-trigger" onclick="toggleCart(true)">
+            Coș (<span class="cart-count">0</span>)
+        </div>
+    </header>
+
+    <main>
+        <div class="checkout-view">
+            <div>
+                <h2 class="form-title">Informații Livrare</h2>
+                <form id="checkout-form">
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label>Prenume</label>
+                            <input type="text" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Nume</label>
+                            <input type="text" required>
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label>Adresă Email</label>
+                        <input type="email" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Telefon</label>
+                        <input type="tel" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Adresă Completă</label>
+                        <input type="text" required>
+                    </div>
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label>Oraș</label>
+                            <input type="text" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Cod Poștal</label>
+                            <input type="text" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%; margin-top: 2rem;">Plasează Comanda</button>
+                </form>
+            </div>
+            <div style="background: #fafafa; padding: 4rem; border: 1px solid #eee;">
+                <h3 style="font-family: var(--font-serif); margin-bottom: 2rem;">Sumar Comandă</h3>
+                <div style="display: flex; justify-content: space-between; margin-bottom: 1rem;">
+                    <span>Subtotal</span>
+                    <span id="checkout-total">0.00 RON</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; border-top: 1px solid #ddd; padding-top: 1rem; font-weight: bold;">
+                    <span>Total</span>
+                    <span id="checkout-total-bold">Calculat la pasul următor</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magazin | Lumière Beauty Studio</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><a href="index.html" style="text-decoration:none; color:inherit;">Lumière</a></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Acasă</a></li>
+                <li><a href="magazin.html">Colecție</a></li>
+                <li><a href="despre-noi.html">Despre Noi</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="cart-trigger" onclick="toggleCart(true)">
+            Coș (<span class="cart-count">0</span>)
+        </div>
+    </header>
+
+    <main>
+        <div class="section-title">
+            <h1 style="font-family: var(--font-serif); font-size: 3.5rem; font-weight: 400;">Colecția Completă</h1>
+            <p style="color: #888; text-transform: uppercase; font-size: 0.65rem; letter-spacing: 0.2em; margin-top: 1rem;">Îngrijire Profesională pentru Păr</p>
+        </div>
+        
+        <div id="shop-grid" class="product-grid">
+            <!-- Populated by JS -->
+        </div>
+    </main>
+
+    <div class="overlay" id="overlay" onclick="toggleCart(false)"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2 style="font-family: var(--font-serif); font-size: 1.2rem;">Coșul Tău</h2>
+            <span style="cursor: pointer; font-size: 1.5rem;" onclick="toggleCart(false)">&times;</span>
+        </div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-footer">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 2rem; font-weight: 500;">
+                <span>TOTAL</span>
+                <span id="cart-total">0.00 RON</span>
+            </div>
+            <button class="btn" style="width: 100%;" id="checkout-trigger">Finalizează Comanda</button>
+        </div>
+    </div>
+
+    <footer style="padding: 10rem 4% 4rem; border-top: 1px solid var(--border-color); background: #fdfdfd;">
+        <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4rem;">
+            <div>
+                <div class="logo" style="margin-bottom: 2rem;">Lumière</div>
+                <p style="color: #888; font-size: 0.85rem; max-width: 300px;">Excelență în îngrijirea părului.</p>
+            </div>
+            <div>
+                <h4 style="text-transform: uppercase; font-size: 0.7rem; letter-spacing: 0.2em; margin-bottom: 2rem;">Link-uri Utile</h4>
+                <ul style="list-style: none; font-size: 0.85rem; line-height: 2.5;">
+                    <li><a href="index.html" style="color: #666; text-decoration: none;">Acasă</a></li>
+                    <li><a href="despre-noi.html" style="color: #666; text-decoration: none;">Despre Noi</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

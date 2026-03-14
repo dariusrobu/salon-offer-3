@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Lumière Beauty Studio</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><a href="index.html" style="text-decoration:none; color:inherit;">Lumière</a></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Acasă</a></li>
+                <li><a href="magazin.html">Colecție</a></li>
+                <li><a href="despre-noi.html">Despre Noi</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="cart-trigger" onclick="toggleCart(true)">
+            Coș (<span class="cart-count">0</span>)
+        </div>
+    </header>
+
+    <main>
+        <div class="container" style="max-width: 1200px; margin: 8rem auto; padding: 0 4%;">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8rem;">
+                <div>
+                    <span class="product-category" style="display: block; margin-bottom: 1rem;">Contactează-ne</span>
+                    <h1 style="font-family: var(--font-serif); font-size: 3.5rem; margin-bottom: 3rem; font-weight: 400;">Suntem aici pentru tine.</h1>
+                    
+                    <div style="margin-bottom: 4rem;">
+                        <h4 style="text-transform: uppercase; font-size: 0.7rem; letter-spacing: 0.15em; margin-bottom: 1rem; color: #888;">Locație</h4>
+                        <p style="font-size: 1.1rem;">Strada Elegantei nr. 12, București, România</p>
+                    </div>
+
+                    <div style="margin-bottom: 4rem;">
+                        <h4 style="text-transform: uppercase; font-size: 0.7rem; letter-spacing: 0.15em; margin-bottom: 1rem; color: #888;">Program</h4>
+                        <p style="font-size: 1.1rem;">Luni - Vineri: 10:00 - 19:00</p>
+                        <p style="font-size: 1.1rem;">Sâmbătă: 10:00 - 14:00</p>
+                    </div>
+
+                    <div>
+                        <h4 style="text-transform: uppercase; font-size: 0.7rem; letter-spacing: 0.15em; margin-bottom: 1rem; color: #888;">Asistență</h4>
+                        <p style="font-size: 1.1rem;">contact@lumierebeauty.ro</p>
+                        <p style="font-size: 1.1rem;">+40 7xx xxx xxx</p>
+                    </div>
+                </div>
+
+                <div style="background: #fafafa; padding: 5rem; border: 1px solid #eee;">
+                    <h3 style="font-family: var(--font-serif); font-size: 1.8rem; margin-bottom: 2rem;">Trimite-ne un mesaj</h3>
+                    <form onsubmit="event.preventDefault(); alert('Mesaj trimis! Vă vom contacta în curând.'); this.reset();">
+                        <div class="input-group">
+                            <label>Nume Complet</label>
+                            <input type="text" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Email</label>
+                            <input type="email" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Subiect</label>
+                            <input type="text" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Mesaj</label>
+                            <textarea style="width: 100%; height: 150px; border: none; border-bottom: 1px solid #eee; background: transparent; padding: 1rem 0; font-family: inherit; font-size: 1rem; outline: none;"></textarea>
+                        </div>
+                        <button type="submit" class="btn" style="width: 100%; margin-top: 2rem;">Trimite Mesajul</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="overlay" id="overlay" onclick="toggleCart(false)"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2 style="font-family: var(--font-serif); font-size: 1.2rem;">Coșul Tău</h2>
+            <span style="cursor: pointer; font-size: 1.5rem;" onclick="toggleCart(false)">&times;</span>
+        </div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-footer">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 2rem; font-weight: 500;">
+                <span>TOTAL</span>
+                <span id="cart-total">0.00 RON</span>
+            </div>
+            <button class="btn" style="width: 100%;" id="checkout-trigger">Finalizează Comanda</button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

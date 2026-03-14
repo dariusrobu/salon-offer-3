@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumière Beauty Studio | Premium Haircare</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><a href="index.html" style="text-decoration:none; color:inherit;">Lumière</a></div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Acasă</a></li>
+                <li><a href="magazin.html">Colecție</a></li>
+                <li><a href="despre-noi.html">Despre Noi</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="cart-trigger" onclick="toggleCart(true)">
+            Coș (<span class="cart-count">0</span>)
+        </div>
+    </header>
+
+    <main>
+        <div class="hero">
+            <div class="hero-content">
+                <span class="product-category" style="color: #666; margin-bottom: 1rem;">Lumière Essentiels</span>
+                <h1>Eleganță în fiecare fibră.</h1>
+                <p>Produse profesionale create pentru a reda strălucirea și vitalitatea naturală a părului tău.</p>
+                <a href="magazin.html" class="btn">Descoperă Colecția</a>
+            </div>
+            <div class="hero-image" style="background-image: url('https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=1200&auto=format&fit=crop');"></div>
+        </div>
+
+        <div class="section-title">
+            <h2>Selecția Noastră</h2>
+            <p style="color: #888; text-transform: uppercase; font-size: 0.65rem; letter-spacing: 0.2em;">Produse Recomandate</p>
+        </div>
+        
+        <div id="shop-grid" class="product-grid">
+            <!-- Populated by JS -->
+        </div>
+    </main>
+
+    <!-- Shared Cart Components -->
+    <div class="overlay" id="overlay" onclick="toggleCart(false)"></div>
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h2 style="font-family: var(--font-serif); font-size: 1.2rem;">Coșul Tău</h2>
+            <span style="cursor: pointer; font-size: 1.5rem;" onclick="toggleCart(false)">&times;</span>
+        </div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-footer">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 2rem; font-weight: 500;">
+                <span>TOTAL</span>
+                <span id="cart-total">0.00 RON</span>
+            </div>
+            <button class="btn" style="width: 100%;" id="checkout-trigger">Finalizează Comanda</button>
+        </div>
+    </div>
+
+    <footer style="padding: 10rem 4% 4rem; border-top: 1px solid var(--border-color); background: #fdfdfd;">
+        <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4rem;">
+            <div>
+                <div class="logo" style="margin-bottom: 2rem;">Lumière</div>
+                <p style="color: #888; font-size: 0.85rem; max-width: 300px;">Excelență în îngrijirea părului. Produse profesionale pentru rezultate de salon, chiar la tine acasă.</p>
+            </div>
+            <div>
+                <h4 style="text-transform: uppercase; font-size: 0.7rem; letter-spacing: 0.2em; margin-bottom: 2rem;">Link-uri Utile</h4>
+                <ul style="list-style: none; font-size: 0.85rem; line-height: 2.5;">
+                    <li><a href="magazin.html" style="color: #666; text-decoration: none;">Colecția Completă</a></li>
+                    <li><a href="despre-noi.html" style="color: #666; text-decoration: none;">Povestea Noastră</a></li>
+                    <li><a href="contact.html" style="color: #666; text-decoration: none;">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 style="text-transform: uppercase; font-size: 0.7rem; letter-spacing: 0.2em; margin-bottom: 2rem;">Abonează-te</h4>
+                <input type="email" placeholder="Email-ul tău" style="margin-bottom: 1.5rem;">
+                <button class="btn" style="padding: 1rem 2rem;">Înscrie-te</button>
+            </div>
+        </div>
+        <div style="margin-top: 8rem; text-align: center; color: #ccc; font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase;">
+            © 2026 Lumière Beauty Studio. Toate drepturile rezervate.
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
