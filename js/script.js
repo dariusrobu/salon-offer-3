@@ -125,6 +125,17 @@ function toggleCart(show) {
     const drawer = document.getElementById('cart-drawer');
     const overlay = document.getElementById('overlay');
     if (drawer && overlay) {
+        if (show) toggleMenu(false); // Close menu if opening cart
+        drawer.classList.toggle('active', show);
+        overlay.classList.toggle('active', show);
+    }
+}
+
+function toggleMenu(show) {
+    const drawer = document.getElementById('nav-drawer');
+    const overlay = document.getElementById('overlay');
+    if (drawer && overlay) {
+        if (show) toggleCart(false); // Close cart if opening menu
         drawer.classList.toggle('active', show);
         overlay.classList.toggle('active', show);
     }

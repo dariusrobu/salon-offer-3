@@ -17,6 +17,9 @@
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
+        <div class="menu-trigger" onclick="toggleMenu(true)">
+            Meniu
+        </div>
         <div class="cart-trigger" onclick="toggleCart(true)">
             Coș (<span class="cart-count">0</span>)
         </div>
@@ -43,8 +46,25 @@
         </div>
     </main>
 
-    <!-- Shared Cart Components -->
-    <div class="overlay" id="overlay" onclick="toggleCart(false)"></div>
+    <!-- Shared Components -->
+    <div class="overlay" id="overlay" onclick="toggleCart(false); toggleMenu(false);"></div>
+    
+    <div class="nav-drawer" id="nav-drawer">
+        <div class="drawer-header">
+            <h2 style="font-family: var(--font-serif); font-size: 1.2rem;">Meniu</h2>
+            <span style="cursor: pointer; font-size: 1.5rem;" onclick="toggleMenu(false)">&times;</span>
+        </div>
+        <div class="drawer-content">
+            <nav class="drawer-nav">
+                <ul>
+                    <li><a href="index.html" onclick="toggleMenu(false)">Acasă</a></li>
+                    <li><a href="magazin.html" onclick="toggleMenu(false)">Colecție</a></li>
+                    <li><a href="despre-noi.html" onclick="toggleMenu(false)">Despre Noi</a></li>
+                    <li><a href="contact.html" onclick="toggleMenu(false)">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
     <div class="cart-drawer" id="cart-drawer">
         <div class="cart-header">
             <h2 style="font-family: var(--font-serif); font-size: 1.2rem;">Coșul Tău</h2>
