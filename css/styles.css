@@ -376,12 +376,131 @@ input {
 
 input:focus { border-color: var(--border-dark); }
 
+/* Grid & Layout Utilities */
+.footer-container {
+    padding: 10rem 4% 4rem;
+    border-top: 1px solid var(--border-color);
+    background: #fdfdfd;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 4rem;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8rem;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
 /* Responsive */
 @media (max-width: 1024px) {
+    .container { margin: 4rem auto !important; }
     .product-grid { grid-template-columns: repeat(2, 1fr); }
     .hero { flex-direction: column; height: auto; }
     .hero-content, .hero-image { width: 100%; padding: 6rem 8%; }
     .hero-image { height: 60vh; }
     .detail-view, .checkout-view { grid-template-columns: 1fr; }
     .cart-drawer { width: 100%; }
+    .contact-grid { gap: 4rem; }
+    .footer-container { padding: 6rem 4% 3rem; }
 }
+
+@media (max-width: 768px) {
+    header {
+        height: auto;
+        padding: 1.5rem 4%;
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    
+    nav ul {
+        gap: 1.5rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    h1 { font-size: 2.5rem !important; }
+    
+    .hero h1 { font-size: 3.5rem; }
+    
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .footer-grid ul {
+        line-height: 3.5 !important;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 4rem;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .detail-content {
+        padding: 4rem 8%;
+    }
+
+    .detail-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .checkout-view > div:last-child {
+        padding: 2rem !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .product-grid { grid-template-columns: 1fr; }
+    
+    .hero h1 { font-size: 2.5rem; }
+    
+    .section-title { padding: 4rem 4% 2rem; }
+    
+    .btn {
+        width: 100%;
+        text-align: center;
+        padding: 1.2rem 1.5rem;
+    }
+
+    .product-item {
+        border-right: none;
+    }
+    
+    .logo { font-size: 1.5rem; }
+    
+    nav ul {
+        gap: 1rem;
+    }
+    
+    nav a {
+        font-size: 0.65rem;
+    }
+
+    .cart-drawer {
+        width: 100%;
+    }
+
+    .cart-header, .cart-items, .cart-footer {
+        padding: 1.5rem !important;
+    }
+    
+    .checkout-view {
+        margin: 3rem auto;
+    }
+}
+
