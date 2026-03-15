@@ -112,10 +112,12 @@ nav a:hover { opacity: 0.5; }
 
 .drawer-nav ul {
     list-style: none;
+    display: block; /* Reset from flex */
 }
 
 .drawer-nav li {
     margin-bottom: 2.5rem;
+    display: block;
 }
 
 .drawer-nav a {
@@ -124,6 +126,7 @@ nav a:hover { opacity: 0.5; }
     font-family: var(--font-serif);
     font-size: 2rem;
     transition: var(--transition);
+    display: block; /* Ensure full width tap target */
 }
 
 .drawer-nav a:hover { opacity: 0.5; padding-left: 1rem; }
